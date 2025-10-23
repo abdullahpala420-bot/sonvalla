@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArenaBattle ⚔️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="grid-bg">
+    <header class="site-header">
+      <h1 class="brand">ArenaBattle ⚔️</h1>
+      <p class="tag">X kullanıcı adlarını gir, arenada kapışsın!</p>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2 class="panel-title">Online Arena Battle</h2>
+        <div class="game-modes">
+          <div class="mode-card">
+            <h3>🎮 Online Battle</h3>
+            <p>Gerçek oyuncularla savaş! 30 saniye bekleme süresi var.</p>
+            <div class="input-group">
+              <input type="text" id="playerName" class="text-input" placeholder="Kullanıcı adınızı girin" maxlength="20" />
+              <button id="joinOnlineBtn" class="btn primary">Online'a Katıl</button>
+            </div>
+            <div class="game-info">
+              <div class="info-item">
+                <span class="label">Aktif Oyuncular:</span>
+                <span id="onlineCount" class="value">0</span>
+              </div>
+              <div class="info-item">
+                <span class="label">Oyun Durumu:</span>
+                <span id="gameStatus" class="value">Beklemede</span>
+              </div>
+              <div class="info-item">
+                <span class="label">Kalan Süre:</span>
+                <span id="countdown" class="value">--</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mode-card">
+            <h3>🎯 Local Battle</h3>
+            <p>Kendi oyuncularınızla yerel savaş.</p>
+            <div class="input-grid">
+              <textarea id="usernames" class="text-input" rows="4" placeholder="username1, username2,\nveya her satıra bir kullanıcı adı"></textarea>
+              <div class="v-sep"></div>
+              <div class="uploader">
+                <label class="file-label">
+                  <input type="file" id="fileInput" accept=".txt" />
+                  <span>Liste yükle (.txt)</span>
+                </label>
+                <p class="hint">Her satır bir kullanıcı adı olacak şekilde.</p>
+              </div>
+            </div>
+            <div class="actions">
+              <button id="startBtn" class="btn primary">Start Battle</button>
+              <button id="demoBtn" class="btn ghost">Demo ile Doldur</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Made for fun · Orbitron font · Neon grid</span>
+    </footer>
+
+    <script src="assets/js/home.js"></script>
+    <script src="assets/js/online.js"></script>
+  </body>
+  </html>
+
+
+
+

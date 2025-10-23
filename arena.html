@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArenaBattle ⚔️ - Battle Arena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="grid-bg">
+    <header class="site-header compact">
+      <a href="index.html" class="brand link">ArenaBattle ⚔️</a>
+      <div class="hud">
+        <div class="badge" id="stateLabel">waiting</div>
+        <div class="badge" id="countLabel">0 players</div>
+        <button id="muteBtn" class="btn sm">🔊</button>
+      </div>
+    </header>
+
+    <main class="arena-wrap">
+      <div id="arena" class="arena"></div>
+    </main>
+
+    <!-- Winner Overlay -->
+    <div id="winnerOverlay" class="overlay hidden">
+      <div class="overlay-card win">
+        <h2>
+          <span class="crown">👑</span>
+          <span class="win-title">Champion!</span>
+        </h2>
+        <p class="win-sub">The last warrior standing</p>
+        <div class="winner-box">
+          <img id="winnerImg" class="avatar big" alt="Winner" />
+          <div>
+            <div id="winnerName" class="winner-name">@username</div>
+            <p>Victory achieved through skill and determination!</p>
+          </div>
+        </div>
+        <div class="overlay-actions">
+          <a id="shareBtn" class="btn primary" target="_blank">Share Victory</a>
+          <button id="restartBtn" class="btn ghost">New Battle</button>
+          <button id="playAgainBtn" class="btn primary">Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/arena.js"></script>
+  </body>
+</html>
